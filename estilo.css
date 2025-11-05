@@ -1,0 +1,32 @@
+body {
+  font-family: Times, 'Times New Roman';
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+header {
+  background-color: rgb(245, 245, 220);
+  color: rgb(0, 0, 0);
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav {
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 25px;
+  display: block;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #666565;
+}
+
